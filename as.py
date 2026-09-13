@@ -27,7 +27,7 @@ test_case = [
         actual_output="relevence means that information is closely connected",
         retrieval_context= ["relevence is defined as information that is closely connected"],
     ),
-        LLMTestCase(
+    LLMTestCase(
         input= "How long is a kilometer?",
         actual_output="a kilometer is 1000 meters long",
         retrieval_context= ["a kilometer is measured as 1000 meters"],
