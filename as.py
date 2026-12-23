@@ -50,7 +50,7 @@ test_case = [
         retrieval_context= ["The passing rate of calculus 3 is %60-%85"],
     ),
 
-    # irrelevnet but faithful
+    # irrelevant but faithful
     LLMTestCase(
         input= "Pass rate percentage of calc3?",
         actual_output="cool water is the result of temperature dropping",
@@ -67,7 +67,7 @@ test_case = [
         retrieval_context= ["jokes: Anita Job, Justin Time, scarecrow"],
     ),
 
-    # irrelevnet and faithless
+    # irrelevant and faithless
     LLMTestCase(
         input= "GPA required for harvard",
         actual_output="the passing rate of calculus is a whoppin %100",
